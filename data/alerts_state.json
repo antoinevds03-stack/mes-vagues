@@ -1,11 +1,4 @@
 {
- "amiets|2026-11-28": {
-  "r": 7,
-  "h0": 8,
-  "h1": 8,
-  "sent": "2026-11-25T08:41:37.352Z",
-  "dayOf": false
- },
  "amiets|2026-11-29": {
   "r": 9,
   "h0": 8,
@@ -18,14 +11,6 @@
   "h0": 11,
   "h1": 11,
   "sent": "2026-11-27T12:31:47.348Z",
-  "dayOf": false,
-  "cancelled": true
- },
- "blancs-sablons|2026-11-28": {
-  "r": 8,
-  "h0": 8,
-  "h1": 8,
-  "sent": "2026-11-25T08:41:37.352Z",
   "dayOf": false,
   "cancelled": true
  },
@@ -52,13 +37,6 @@
   "dayOf": false,
   "cancelled": true
  },
- "moulin-de-la-rive|2026-11-28": {
-  "r": 9,
-  "h0": 17,
-  "h1": 17,
-  "sent": "2026-11-25T08:41:37.352Z",
-  "dayOf": true
- },
  "moulin-de-la-rive|2026-11-29": {
   "r": 8,
   "h0": 8,
@@ -79,13 +57,6 @@
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
   "dayOf": false
- },
- "pors-ar-villec|2026-11-28": {
-  "r": 8,
-  "h0": 8,
-  "h1": 8,
-  "sent": "2026-11-25T08:41:37.352Z",
-  "dayOf": true
  },
  "pors-ar-villec|2026-11-29": {
   "r": 10,
@@ -114,13 +85,6 @@
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
   "dayOf": false
- },
- "sables-blancs-locquirec|2026-11-28": {
-  "r": 8,
-  "h0": 8,
-  "h1": 17,
-  "sent": "2026-11-25T08:41:37.352Z",
-  "dayOf": true
  },
  "sables-blancs-locquirec|2026-11-29": {
   "r": 8,
