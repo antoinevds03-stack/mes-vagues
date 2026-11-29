@@ -1,10 +1,10 @@
 {
  "amiets|2026-11-29": {
-  "r": 9,
-  "h0": 8,
-  "h1": 17,
+  "r": 8,
+  "h0": 11,
+  "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  },
  "amiets|2026-11-30": {
   "r": 8,
@@ -33,9 +33,8 @@
   "r": 7,
   "h0": 11,
   "h1": 11,
-  "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false,
-  "cancelled": true
+  "sent": "2026-11-29T07:33:14.760Z",
+  "dayOf": true
  },
  "moulin-de-la-rive|2026-11-29": {
   "r": 8,
@@ -53,17 +52,17 @@
  },
  "penthievre|2026-11-29": {
   "r": 10,
-  "h0": 8,
+  "h0": 11,
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  },
  "pors-ar-villec|2026-11-29": {
-  "r": 10,
+  "r": 9,
   "h0": 8,
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  },
  "pors-ar-villec|2026-11-30": {
   "r": 9,
@@ -73,25 +72,25 @@
   "dayOf": false
  },
  "port-bara|2026-11-29": {
-  "r": 10,
-  "h0": 8,
+  "r": 9,
+  "h0": 11,
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  },
  "port-blanc|2026-11-29": {
-  "r": 10,
-  "h0": 8,
+  "r": 8,
+  "h0": 11,
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  },
  "sables-blancs-locquirec|2026-11-29": {
   "r": 8,
-  "h0": 8,
+  "h0": 11,
   "h1": 17,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  },
  "sables-blancs-locquirec|2026-11-30": {
   "r": 7,
@@ -101,10 +100,10 @@
   "dayOf": false
  },
  "sainte-barbe|2026-11-29": {
-  "r": 8,
-  "h0": 8,
+  "r": 10,
+  "h0": 11,
   "h1": 11,
   "sent": "2026-11-26T16:58:44.281Z",
-  "dayOf": false
+  "dayOf": true
  }
 }
