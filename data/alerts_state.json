@@ -41,6 +41,13 @@
   "sent": "2026-12-14T14:15:09.408Z",
   "dayOf": false
  },
+ "pors-ar-villec|2026-12-18": {
+  "r": 7,
+  "h0": 11,
+  "h1": 11,
+  "sent": "2026-12-16T17:18:17.250Z",
+  "dayOf": false
+ },
  "sables-blancs-locquirec|2026-12-16": {
   "r": 7,
   "h0": 14,
@@ -53,6 +60,13 @@
   "h0": 11,
   "h1": 14,
   "sent": "2026-12-14T14:15:09.408Z",
+  "dayOf": false
+ },
+ "sables-blancs-locquirec|2026-12-18": {
+  "r": 7,
+  "h0": 17,
+  "h1": 17,
+  "sent": "2026-12-16T17:18:17.250Z",
   "dayOf": false
  }
 }
