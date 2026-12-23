@@ -47,7 +47,8 @@
   "h0": 11,
   "h1": 11,
   "sent": "2026-12-23T10:10:56.034Z",
-  "dayOf": false
+  "dayOf": false,
+  "cancelled": true
  },
  "sables-blancs-locquirec|2026-12-25": {
   "r": 9,
