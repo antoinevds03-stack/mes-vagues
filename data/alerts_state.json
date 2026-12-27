@@ -4,7 +4,8 @@
   "h0": 11,
   "h1": 11,
   "sent": "2026-12-26T10:07:19.126Z",
-  "dayOf": false
+  "dayOf": false,
+  "cancelled": true
  },
  "pors-ar-villec|2026-12-29": {
   "r": 8,
